@@ -1,7 +1,3 @@
-# Calibration
-
-TODO
-
 ## Lens Calibration
 
 TODO
