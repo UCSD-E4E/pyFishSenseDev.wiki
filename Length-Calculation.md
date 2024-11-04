@@ -1,7 +1,3 @@
-# Length Calculation
-
-TODO
-
 ## Depth Point Calculation
 
 TODO
