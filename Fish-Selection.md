@@ -1,7 +1,3 @@
-# Fish Selection
-
-TODO
-
 ## Laser Detection
 
 A binary classification model detects where the laser is in 2D pixel coordinates.
