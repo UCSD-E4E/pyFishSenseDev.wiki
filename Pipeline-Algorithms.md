@@ -1,3 +1,5 @@
+The best way to learn how the pipeline works is to run it yourself. Take a look at [this notebook](https://github.com/UCSD-E4E/fishsense-lite/blob/main/demo/pipeline.ipynb).
+
 ## Table of Contents
 
 - [Introduction](https://github.com/UCSD-E4E/pyFishSenseDev/wiki/Introduction)
