@@ -1,6 +1,6 @@
 ## Table of Contents
 
-- [Introduction](https://github.com/UCSD-E4E/pyFishSenseDev/wiki/Introduction)
+- [Introduction](https://github.com/UCSD-E4E/pyFishSenseDev/wiki)
 - [Pipeline](https://github.com/UCSD-E4E/pyFishSenseDev/wiki/Pipeline-Algorithms)
   - [Calibration](https://github.com/UCSD-E4E/pyFishSenseDev/wiki/Calibration)
     - [Lens Calibration](https://github.com/UCSD-E4E/pyFishSenseDev/wiki/Calibration#lens-calibration)
