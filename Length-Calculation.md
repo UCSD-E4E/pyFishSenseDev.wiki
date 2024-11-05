@@ -54,7 +54,7 @@ The current implementation of this algorithm is as follows:
 
 #### Tail correction
 
-TODO
+There currently is not a good tail correction algorithm. This is a work in progress.
 
 ## Head-to-fork Length
 
